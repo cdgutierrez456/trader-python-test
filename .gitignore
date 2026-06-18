@@ -1,0 +1,25 @@
+# Data
+data/raw/*.csv
+data/raw/*.parquet
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/plots/
+
+# Models
+models/*.pkl
+models/*.h5
+models/*.joblib
+
+# Environment
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
